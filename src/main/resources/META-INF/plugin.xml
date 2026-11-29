@@ -1,10 +1,10 @@
 <idea-plugin url="https://github.com/downace/StormFox">
     <id>com.github.downace.stormfox</id>
-    <name>StormFox</name>
+    <name>StormFox for Mago</name>
     <vendor>Sergey Malchits</vendor>
 
     <description><![CDATA[
-    <p><a href="https://mago.carthage.software/">Mago</a> integration for PHP and Twig: format and lint code, and analyze PHP types and logic using your project's Mago configuration.</p>
+    <p>Unofficial <a href="https://mago.carthage.software/">Mago</a> integration for PHP and Twig: format and lint code, and analyze PHP types and logic using your project's Mago configuration.</p>
     <p>
         Feel free to <a href="https://github.com/downace/StormFox/issues">report issues</a> if you encounter errors or need more features.
     </p>
@@ -38,9 +38,7 @@
 
     <change-notes><![CDATA[
     <ul>
-        <li><b>Configure diagnostic options and check modes for each Mago tool.</b></li>
-        <li>Show inspection status next to configuration links in Mago settings.</li>
-        <li>Identify the Mago tool in diagnostic tooltips.</li>
+        <li>Update plugin name and description</li>
     </ul>
     ]]></change-notes>
 
