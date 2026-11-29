@@ -11,7 +11,7 @@ plugins {
 }
 
 group = "com.github.downace.stormfox"
-version = "0.8.0"
+version = "1.0.0"
 
 repositories {
     mavenCentral()
@@ -100,7 +100,6 @@ intellijPlatform {
 
     pluginConfiguration {
         id = "com.github.downace.stormfox"
-        name = "StormFox"
         version = project.version.toString()
 
         vendor {
